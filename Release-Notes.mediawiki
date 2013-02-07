@@ -1,5 +1,21 @@
 Release Notes generated with command `stepup changelog --format=wiki`
 
+== v0.9.0 (Feb/07 2013 10:03 -0200 by Marcelo Manzan) ==
+
+Bugfixes:
+
+* Avoiding customized decoration when extracting the message from version tag
+
+Features:
+
+* added a new changelog formatter for Confluence - http://www.atlassian.com/software/confluence
+
+== v0.8.2 (Jan/07 2013 14:31 -0200 by Marcelo Manzan) ==
+
+Changes:
+
+* Command line 'version show' now accepts '--next-release' options
+
 == v0.8.1 (Mar/21 2012 14:22 -0300 by Marcelo Manzan) ==
 
 Bugfixes:
