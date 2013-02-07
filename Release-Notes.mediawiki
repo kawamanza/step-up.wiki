@@ -1,5 +1,11 @@
 Release Notes generated with command `stepup changelog --format=wiki`
 
+== v0.9.1 (Feb/07 2013 10:57 -0200 by Marcelo Manzan) ==
+
+Bugfixes:
+
+* Forcing standard output of date when retrieving data from version tag
+
 == v0.9.0 (Feb/07 2013 10:03 -0200 by Marcelo Manzan) ==
 
 Bugfixes:
