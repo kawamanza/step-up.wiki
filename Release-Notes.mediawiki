@@ -1,5 +1,11 @@
 Release Notes generated with command `stepup changelog --format=wiki`
 
+== v0.9.5 (Feb/14 2014 06:08 -0200 by Marcelo Manzan) ==
+
+Changes:
+
+* Support to RPM version output format
+
 == v0.9.4 (Feb/14 2014 05:44 -0200 by Marcelo Manzan) ==
 
 Changes:
