@@ -1,5 +1,11 @@
 Release Notes generated with command `stepup changelog --format=wiki`
 
+== v0.9.6 (Mar/11 2014 10:01 -0300 by Marcelo Manzan) ==
+
+Bugfixes:
+
+* Using quiet mode to get the tag info (encoding problems)
+
 == v0.9.5 (Feb/14 2014 06:08 -0200 by Marcelo Manzan) ==
 
 Changes:
