@@ -1,5 +1,29 @@
 Release Notes generated with command `stepup changelog --format=wiki`
 
+== v0.9.9 (Nov/24 2015 00:21 -0200 by Marcelo Manzan) ==
+
+Changes:
+
+* The command version-create now has the default
+    option "--no-editor".
+
+== v0.9.8 (May/03 2015 23:36 -0300 by Marcelo Manzan) ==
+
+Bugfixes:
+
+* Avoiding increment when the ref is already versioned
+
+== v0.9.7 (Apr/25 2015 01:21 -0300 by Marcelo Manzan) ==
+
+Changes:
+
+* Verifying VIM location even with folder path prefix
+
+Bugfixes:
+
+* Add --pretty=medium as default option to avoid a customized git-config
+    in order to get the changelog
+
 == v0.9.6 (Mar/11 2014 10:01 -0300 by Marcelo Manzan) ==
 
 Bugfixes:
